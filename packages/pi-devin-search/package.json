@@ -3,7 +3,7 @@
   "version": "0.1.1",
   "description": "Native pi CLI extension for Devin web and local code search",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": ["pi-package"],
   "engines": { "node": ">=22.19.0" },
   "files": ["dist", "README.md", "LICENSE", "NOTICE"],

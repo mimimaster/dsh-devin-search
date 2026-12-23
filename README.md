@@ -2,7 +2,7 @@
 
 面向 AI 编程智能体的 Devin 搜索集成套件，包含适用于 **DeepSeek Harness (DSH)** 的运行时插件与面向 **[Pi Coding Agent](https://pi.dev)** 的原生 CLI 扩展。两个生态共享经安全审计的 Devin 认证流程与只读本地代码检索沙箱。
 
-开源仓库：https://github.com/mimimaster/dsh-devin-search · MIT 许可证（第三方协议实现的来源见 `NOTICE`）
+开源仓库：https://github.com/mimimaster/dsh-devin-search · MITNC-1.0 (MIT + NO CLAUDE License) 许可证（第三方协议实现的来源见 `NOTICE`）
 相关生态：[piwin](https://github.com/mimimaster/piwin) · [Linux.Do](https://linux.do)
 
 > **注意：** 本仓库 DSH 插件包名为 `dsh-devin-search`（请勿使用已废弃的旧包名 `dsh-plugin-devin`）；Pi 原生扩展包名为 `pi-devin-search`（位于 `packages/pi-devin-search`）。
@@ -164,7 +164,7 @@ cd packages/pi-devin-search && npm pack --dry-run
 
 ### License
 
-[MIT](./LICENSE) — 所有源码、会话记录与凭证默认存储于用户本地，尊重代码主权与数据隐私。
+[MITNC-1.0 (MIT + NO CLAUDE License)](./LICENSE) — 所有源码、会话记录与凭证默认存储于用户本地，尊重代码主权与数据隐私。
 
 ### 作者真人说明
 

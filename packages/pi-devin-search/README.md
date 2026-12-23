@@ -82,4 +82,4 @@ pi -e /path/to/dsh-plugin-devin/packages/pi-devin-search/dist/extension.js
 
 ### License
 
-[MIT](./LICENSE) — 所有源码、会话记录与凭证默认存储于用户本地，尊重代码主权与数据隐私。
+[MITNC-1.0 (MIT + NO CLAUDE License)](./LICENSE) — 所有源码、会话记录与凭证默认存储于用户本地，尊重代码主权与数据隐私。

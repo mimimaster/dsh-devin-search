@@ -32,7 +32,7 @@
     "LICENSE",
     "NOTICE"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.19.0",
     "dsh": ">=0.1.7-rc.1 <0.3.0-0"
